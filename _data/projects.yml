@@ -266,6 +266,20 @@ Fennel:
   summary: >
     A lisp which compiles to Lua with zero overhead, revived by technomancy.
 
+Fid:
+  website: https://fid-lang.org
+  github: pledgeandgrow/fid
+  author: mehdi-berel
+  summary: >
+    Systems language with borrow checking, capabilities on imports and
+    effect tracking; self-hosting compiler, no LLVM, no GC.
+  tags:
+    - compiler
+    - interpreter
+    - systems
+    - static types
+    - strong types
+
 Fir:
   website: https://fir-lang.github.io
   github: fir-lang/fir
