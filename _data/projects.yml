@@ -1186,3 +1186,31 @@ Wu:
   summary: >
     An expression oriented, gradually typed, sweet,
     and mission-critical programming language.
+Brakvo:
+  website: https://brakvo.pages.dev/?utm_source=proglangdesign&utm_medium=referral&utm_campaign=brakvo_launch
+  github: shaseypr/Brakvo
+  author: Israel Requena Arzuaga
+  summary: >
+    A Spanish/English programming language created in Juncos, Puerto Rico, with a secure sandbox,
+    optional static typing, and compilation through Go. Its numeric-code idea aims to create programs
+    in milliseconds on any device rather than load heavy artifacts.
+  tags:
+    - compiler
+    - interpreter
+    - educational
+    - static types
+    - strong types
+
+
+
+
+
+
+
+
+
+
+
+
+
+
