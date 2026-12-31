@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="AIL logo">
+  <rect width="256" height="256" rx="56" fill="#0f172a"/>
+  <path d="M96 64 L48 128 L96 192" fill="none" stroke="#f8fafc" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 64 L208 128 L160 192" fill="none" stroke="#f8fafc" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="118" y="58" width="20" height="140" rx="10" fill="#3b82f6" transform="rotate(12 128 128)"/>
+</svg>

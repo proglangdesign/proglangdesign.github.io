@@ -33,6 +33,19 @@ AEC:
   summary: >
     A low-level programming language with syntax inspired by BASIC and Ada. Right now, it can target x86 and WebAssembly.
 
+AIL:
+  github: ParsaESC/ail-lang
+  icon: ail.svg
+  author: Parsa Shabani
+  summary: >
+    Agent-first compiled language: 25-token diagnostics, 5 ms checks, checked effects, contracts, MCP + LSP, compiles to ISO C11.
+  tags:
+    - compiler
+    - imperative
+    - static types
+    - strong types
+    - systems
+
 Alain:
   website: https://sr.ht/~carlomonte/Alain/
   author: Carlo Monte
